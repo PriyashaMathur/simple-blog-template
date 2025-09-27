@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Modern JavaScript",
+    "author": "Alex Doe",
+    "date": "2025-09-27",
+    "snippet": "An introduction to the key features of ES6+ like arrow functions, promises, and async/await...",
+    "content": "<h2>Mastering ES6+ Features</h2><p>Modern JavaScript, often referred to as ES6 and beyond, has introduced a plethora of features that make the language more powerful and expressive. One of the most significant additions is <strong>arrow functions</strong>, which provide a more concise syntax for writing function expressions.</p><p>Another key feature is <strong>Promises</strong>, which offer a cleaner way to handle asynchronous operations, avoiding the dreaded 'callback hell'. Building on promises, <code>async/await</code> provides syntactic sugar that makes asynchronous code look and behave a little more like synchronous code, which can be much easier to read and reason about.</p>"
+  },
+  {
+    "id": 2,
+    "title": "A Guide to Responsive Web Design",
+    "author": "Jane Smith",
+    "date": "2025-09-25",
+    "snippet": "Learn the fundamentals of creating websites that look great on any device, from desktops to mobile phones...",
+    "content": "<h2>The Core of Responsiveness</h2><p>Responsive web design is primarily about using HTML and CSS to automatically resize, hide, shrink, or enlarge a website, to make it look good on all devices (desktops, tablets, and phones). The key principles are:</p><ul><li><strong>Fluid Grids:</strong> Using relative units like percentages, rather than fixed units like pixels, for column widths.</li><li><strong>Flexible Images:</strong> Using CSS rules to ensure images scale within their containing elements.</li><li><strong>Media Queries:</strong> Applying different CSS styles depending on the characteristics of the device, such as its screen width.</li></ul>"
+  },
+  {
+    "id": 3,
+    "title": "CSS Flexbox vs. Grid",
+    "author": "Alex Doe",
+    "date": "2025-09-22",
+    "snippet": "A breakdown of two powerful CSS layout modules and when you should choose one over the other...",
+    "content": "<h2>One Dimension vs. Two Dimensions</h2><p>The primary difference between CSS Flexbox and Grid is that <strong>Flexbox</strong> was designed for layout in one dimension – either a row or a column. It excels at distributing space along a single axis.</p><p>On the other hand, <strong>CSS Grid</strong> was designed for two-dimensional layout – rows and columns at the same time. This makes it ideal for creating complex layouts and aligning items into a grid structure. While you can often achieve similar results with both, choosing the right tool for the job can make your CSS cleaner and more intuitive.</p>"
+  }
+]
